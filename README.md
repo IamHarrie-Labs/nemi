@@ -2,7 +2,7 @@
 
 Nemi (short for near miss) is a set of test questions for Telegraph's evaluation pool, made for Hackathon Season II Part 2. In each one the wrong answer looks reasonable.
 
-**I claim 8,079 questions in 48 topics.** The 4,189 hardest to shortcut are in their own list, `STRONGEST.csv`. 10,568 of my questions have passed. I left out the ones that break a rule below.
+**I claim 8,192 questions in 48 topics.** The 4,208 hardest to shortcut are in their own list, `STRONGEST.csv`. 10,681 of my questions have passed. I left out the ones that break a rule below.
 
 ## Check it yourself
 
@@ -15,9 +15,9 @@ node check.mjs
 It reads every record from my two wallets and looks up each claimed question. On 28 December 2026 it printed:
 
 ```
-Records from both wallets: 12216. Passed: 10568
-Claimed questions that count now: 8079 of 8079, in 48 task types
-Claimed questions with the same provenance class on record: 8079 of 8079
+Records from both wallets: 12335. Passed: 10681
+Claimed questions that count now: 8192 of 8192, in 48 task types
+Claimed questions with the same provenance class on record: 8192 of 8192
 Claimed twice: 0. Sent before 17 December 2026: 0
 ```
 
@@ -40,7 +40,7 @@ I downloaded the sources again and compared every claimed answer in ten topics.
 | Power prices (Energi Data Service) | 87 of 87 |
 | Weather (NOAA) | 59 of 59 |
 
-The missing translation is correct, but its French reference is no longer in the public export. All 368 claimed code, code review and contract questions have been run, and the right answers held.
+The missing translation is correct, but its French reference is no longer in the public export. All 481 claimed code, code review and contract questions have been run, and the right answers held.
 
 SEC's data feed holds net income in thousands or millions for a few companies where dollars are expected. Six questions had used those figures, so I removed them.
 
@@ -62,11 +62,11 @@ A topic of 30 or more questions is dropped if the right answer can be picked at 
 
 | Trick | Right |
 |---|---|
-| A small model trained only on the answers | 55.3% |
-| Always take the longer answer | 50.9% |
-| Take the answer that shares more words with the reference | 70.9% |
+| A small model trained only on the answers | 54.4% |
+| Always take the longer answer | 50.8% |
+| Take the answer that shares more words with the reference | 71.2% |
 
-Word matching is the main weakness. `STRONGEST.csv` holds the 4,189 questions, in 39 topics, where it picks the wrong answer or ties. 4,097 of those carry a public source. `BASELINES.csv` has all three for every topic, including the ones that do badly. Small topics give unreliable percentages.
+Word matching is the main weakness. `STRONGEST.csv` holds the 4,208 questions, in 39 topics, where it picks the wrong answer or ties. 4,097 of those carry a public source. `BASELINES.csv` has all three for every topic, including the ones that do badly. Small topics give unreliable percentages.
 
 ## Files
 
