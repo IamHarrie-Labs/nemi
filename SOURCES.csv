@@ -1,0 +1,29 @@
+source,name,claimed_questions,task_types,terms
+data.sec.gov,SEC EDGAR and XBRL,3277,FINANCIAL_DATA REGULATORY_FILING_MONITOR,Public domain (US government)
+services.nvd.nist.gov,"NVD, with FIRST EPSS scores and CISA KEV",2262,VULNERABILITY_TRIAGE,Public domain (US government); EPSS is free to use with credit; KEV is CC0
+tatoeba.org,Tatoeba,1369,LANGUAGE_TRANSLATION,CC BY 2.0 FR
+api.fda.gov,openFDA,1302,CONTENT_EXTRACTION ENTITY_EXTRACTION QUESTION_ANSWERING,CC0
+api.openligadb.de,OpenLigaDB,811,GAME_RESULT QUESTION_ANSWERING,ODbL 1.0
+api-web.nhle.com,NHL,756,EVENT_OUTCOME_RESOLUTION GAME_RESULT SPORTS_SCORE,Not clearly open: the NHL terms allow non-commercial use. Only scores and dates were used
+original,Written for Nemi,672,CARRIER_SERVICEABILITY CODE_GENERATION CODE_REVIEW CONTRACT_OBLIGATION_AUDIT CREDIT_SCORE_VERIFY CUSTOMER_TICKET_RESOLUTION EMAIL_SECURITY FARE_RULE_VERIFY INVOICE_LEDGER_RECONCILE OPTIMAL_EXECUTION_ROUTE RETURN_POLICY_VERIFY SLA_COMPLIANCE SMART_CONTRACT_AUDIT WAREHOUSE_INVENTORY,"My own work, marked unverified by Telegraph"
+nvd.nist.gov,"NVD, with CISA KEV dates in some",422,CVE_LOOKUP_CVSS QUESTION_ANSWERING TEXT_CLASSIFICATION,Public domain (US government); KEV is CC0
+www.federalregister.gov,Federal Register,244,CONTENT_EXTRACTION GRAMMAR_SPELL_CHECK KEYWORD_EXTRACTION,Public domain (US government)
+api.worldbank.org,World Bank,203,MACRO_ECONOMIC_INDICATOR,CC BY 4.0
+api.llama.fi,DefiLlama,184,TVL_LOOKUP,"Not clear: free public API, no open licence found"
+api.frankfurter.dev,ECB rates through Frankfurter,172,CURRENCY_EXCHANGE_CONVERT,"Free to use, commercial use included"
+air-quality-api.open-meteo.com,"Open-Meteo, CAMS data",155,AIR_QUALITY_INDEX,CC BY 4.0
+api.energidataservice.dk,Energi Data Service,87,GRID_POWER_PRICE,CC BY 4.0
+www.ncei.noaa.gov,NOAA,59,WEATHER_FORECAST_VERIFY,Public domain (US government)
+earthquake.usgs.gov,USGS,37,EVENT_OUTCOME_RESOLUTION FACT_CHECK,Public domain (US government)
+sanctionssearch.ofac.treas.gov,OFAC sanctions list,34,SANCTIONS_SCREENING_MATCH,Public domain (US government)
+etherscan.io,Blockchain records,24,CRYPTO_TRANSFER_VERIFY GAS_PRICE LIQUIDITY_DEPTH_VERIFY ONCHAIN_METRIC_VERIFY ONCHAIN_TX_LOOKUP TOKEN_TOTAL_SUPPLY_VERIFY,"Public chain data, read from public nodes. The explorer address is a place to view the record"
+polygonscan.com,Blockchain records,10,CRYPTO_TRANSFER_VERIFY ONCHAIN_METRIC_VERIFY ONCHAIN_TX_LOOKUP TOKEN_TOTAL_SUPPLY_VERIFY,"Public chain data, read from public nodes. The explorer address is a place to view the record"
+api.gleif.org,GLEIF,8,CORPORATE_REGISTRY_LOOKUP,CC0
+basescan.org,Blockchain records,7,CRYPTO_TRANSFER_VERIFY ONCHAIN_TX_LOOKUP TOKEN_TOTAL_SUPPLY_VERIFY,"Public chain data, read from public nodes. The explorer address is a place to view the record"
+doi.org,Crossref and OpenAlex records,3,ACADEMIC_SEARCH,Bibliographic facts; OpenAlex is CC0
+arbiscan.io,Blockchain records,3,ONCHAIN_METRIC_VERIFY TOKEN_TOTAL_SUPPLY_VERIFY,"Public chain data, read from public nodes. The explorer address is a place to view the record"
+mempool.space,Bitcoin blocks,2,MINING_HASHPRICE_VERIFY,Public chain data
+mesonet.agron.iastate.edu,Iowa Environmental Mesonet,2,STORM_ALERT,Public domain
+optimistic.etherscan.io,Blockchain records,1,CROSS_CHAIN_STATE_VERIFY,"Public chain data, read from public nodes. The explorer address is a place to view the record"
+ethereum-beacon-api.publicnode.com,Ethereum beacon chain,1,VALIDATOR_PERFORMANCE_VERIFY,Public chain data
+www.cisa.gov,CISA KEV,1,VULNERABILITY_TRIAGE,CC0
