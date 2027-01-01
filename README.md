@@ -2,7 +2,7 @@
 
 How do we know when a scorer can be trusted? One way is to show it two answers, one right and one slightly wrong, and see which it prefers. Nemi (short for near miss) is a set of such questions for Telegraph's evaluation pool, made for Hackathon Season II Part 2. In each one the wrong answer looks reasonable.
 
-**I claim 17,027 questions in 66 topics.** 19,567 of my questions have passed Telegraph's checks. I left out the ones that break a rule below. In 10,036 of the claimed questions, matching words with the reference does not find the right answer. Those are listed in `STRONGEST.csv`.
+**I claim 17,250 questions in 66 topics.** 19,791 of my questions have passed Telegraph's checks. I left out the ones that break a rule below. In 10,236 of the claimed questions, matching words with the reference does not find the right answer. Those are listed in `STRONGEST.csv`.
 
 ## Check it yourself
 
@@ -15,9 +15,9 @@ node check.mjs
 It reads every record from my two wallets and looks up each claimed question. On 1 January 2027 it printed:
 
 ```
-Records from both wallets: 22627. Passed: 19567
-Claimed questions that count now: 17027 of 17027, in 66 task types
-Claimed questions with the same provenance class on record: 17027 of 17027
+Records from both wallets: 22627. Passed: 19793
+Claimed questions that count now: 17250 of 17250, in 66 task types
+Claimed questions with the same provenance class on record: 17250 of 17250
 Claimed twice: 0. Sent before 17 December 2026: 0
 ```
 
@@ -78,15 +78,15 @@ I also tried purchase orders, shop orders, sensors, suppliers, delivery slots, l
 
 ## 2. Can a simple trick find the answer?
 
-A good question should not be answerable without understanding it. I tried three tricks on all 17,027 claimed questions. A score of 50% means the trick does not help.
+A good question should not be answerable without understanding it. I tried three tricks on all 17,250 claimed questions. A score of 50% means the trick does not help.
 
 | Trick | Right |
 |---|---|
-| A small model trained only on the answers | 53.7% |
+| A small model trained only on the answers | 54.0% |
 | Always take the longer answer | 50.3% |
-| Take the answer that shares more words with the reference | 66.6% |
+| Take the answer that shares more words with the reference | 66.4% |
 
-Word matching is the main weakness. It reaches 88.4% on company filings, and about 100% on spelling and on names in a text, where the right answer has to repeat the reference. It fails or ties on 10,036 questions in 53 topics, and 9,688 of those carry a public source. `BASELINES.csv` has all three results for every topic, including the ones that do badly. Small topics give unreliable percentages.
+Word matching is the main weakness. It reaches 88.4% on company filings, and about 100% on spelling and on names in a text, where the right answer has to repeat the reference. It fails or ties on 10,236 questions in 53 topics, and 9,888 of those carry a public source. `BASELINES.csv` has all three results for every topic, including the ones that do badly. Small topics give unreliable percentages.
 
 **What I left out**
 
@@ -101,7 +101,7 @@ Word matching is the main weakness. It reaches 88.4% on company filings, and abo
 
 A topic of 30 or more questions is dropped if the right answer can be picked at least 85% of the time by a small model trained only on the answers, or by always taking the shorter or longer one. That removed altered text, AI summaries and finished-work checks. Dependency checks failed on 25 December and have been close to the line since, so I keep them out too.
 
-Similarity failed this test before and was out of my earlier claim. When I looked for the reason, I found that many wrong answers named their own mistake. I removed those 255 questions, wrote new ones in which both answers have the same form, and measured again. Guessing from the answers alone now works 68.8% of the time, so the topic is back. That is still higher than I would like. Which 25 stay is decided by record hash. No rule looks at a result from Telegraph's scorer.
+Similarity failed this test before and was out of my earlier claim. When I looked for the reason, I found that many wrong answers named their own mistake. I removed those 255 questions, wrote new ones in which both answers have the same form, and measured again. Guessing from the answers alone now works 67.6% of the time, so the topic is back. That is still higher than I would like. Which 25 stay is decided by record hash. No rule looks at a result from Telegraph's scorer.
 
 ## 3. Do the questions challenge a scorer?
 
@@ -111,22 +111,22 @@ Code is harder for it. Across three earlier tests of 316 code-writing pairs, it 
 
 ## 4. What does it cover?
 
-17,027 claimed questions in 66 topics, from 23 kinds of public record and from tasks I wrote myself.
+17,250 claimed questions in 66 topics, from 23 kinds of public record and from tasks I wrote myself.
 
 | State of my 22,627 records | Records |
 |---|---|
-| Passed | 19,567 |
+| Passed | 19,791 |
 | Held for review | 2,332 |
-| Held because one topic received too many | 560 |
-| Rejected | 168 |
+| Held because one topic received too many | 335 |
+| Rejected | 169 |
 
-Each of Telegraph's 18 mission briefs names the topics it needs. 14,357 claimed questions belong to at least one. A question can serve several missions, so the rows add up to more than the claim.
+Each of Telegraph's 18 mission briefs names the topics it needs. 14,580 claimed questions belong to at least one. A question can serve several missions, so the rows add up to more than the claim.
 
 | Mission | Topics | Claimed questions | Word matching fails or ties |
 |---|---|---|---|
 | [1 Exchange](https://github.com/telegraphprotocol/bounties/issues/189) | 7 | 211 | 46 |
 | [2 Stablecoin](https://github.com/telegraphprotocol/bounties/issues/190) | 9 | 776 | 109 |
-| [3 Institutional Markets](https://github.com/telegraphprotocol/bounties/issues/191) | 9 | 7,473 | 4,936 |
+| [3 Institutional Markets](https://github.com/telegraphprotocol/bounties/issues/191) | 9 | 7,696 | 5,136 |
 | [4 Legal](https://github.com/telegraphprotocol/bounties/issues/192) | 11 | 7,222 | 3,648 |
 | [5 Conflict Intelligence](https://github.com/telegraphprotocol/bounties/issues/193) | 4 | 312 | 188 |
 | [6 Resources & Agriculture](https://github.com/telegraphprotocol/bounties/issues/194) | 6 | 363 | 149 |
@@ -135,7 +135,7 @@ Each of Telegraph's 18 mission briefs names the topics it needs. 14,357 claimed 
 | [9 Personal Agent](https://github.com/telegraphprotocol/bounties/issues/197) | 5 | 6,503 | 3,445 |
 | [10 Model Economy](https://github.com/telegraphprotocol/bounties/issues/198) | 7 | 6,945 | 5,265 |
 | [11 Autonomous Systems](https://github.com/telegraphprotocol/bounties/issues/199) | 6 | 4,098 | 2,858 |
-| [12 Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) | 11 | 3,161 | 2,033 |
+| [12 Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) | 11 | 3,384 | 2,233 |
 | [13 Asset Management](https://github.com/telegraphprotocol/bounties/issues/201) | 8 | 886 | 289 |
 | [14 Web3 Native & DeFi](https://github.com/telegraphprotocol/bounties/issues/202) | 7 | 2,405 | 2,334 |
 | [15 Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) | 5 | 96 | 39 |
@@ -151,7 +151,7 @@ I also wanted to see how this looks in practice. On 24 December I asked Telegrap
 
 ## Known limits
 
-- Coverage is uneven. The three largest topics hold 52% of the claim, and 19 topics have fewer than 15 questions. Missions 15, 1 and 5 have the fewest.
+- Coverage is uneven. The three largest topics hold 53% of the claim, and 19 topics have fewer than 15 questions. Missions 15, 1 and 5 have the fewest.
 - I wrote the wrong answers by changing a detail. They may differ from the mistakes real miners make.
 - Many questions follow templates over public records, and some records appear in more than one topic.
 - I ran the checks myself, with an AI assistant.
