@@ -150,7 +150,7 @@ I also wanted to see how this looks in practice. On 24 December I asked Telegrap
 - Coverage is uneven. The three largest topics hold 53% of the claim, and 12 topics have fewer than 15 questions. Missions 15, 1 and 6 have the fewest.
 - I wrote the wrong answers by changing a detail. They may differ from the mistakes real miners make.
 - Many questions follow templates over public records, and some records appear in more than one topic.
-- I ran the checks myself, with an AI assistant. No outside reviewer has repeated them.
+- I ran the checks myself, with an AI assistant.
 - Terms are not clearly open for two sources: NHL (756 questions) and DefiLlama (184). `SOURCES.csv` gives the terms I found for each source.
 - Company figures can be restated after a question is written. Exploit scores are those of 20 or 28 December 2026 and will move.
 - Everything ran on Telegraph's test network.
